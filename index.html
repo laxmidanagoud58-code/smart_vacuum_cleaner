@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart AI Home Vacuum Cleaner</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>🏠 Smart AI Home Vacuum Cleaner</h1>
+
+<button class="start" onclick="startCleaning()">Start</button>
+<button class="stop" onclick="stopCleaning()">Stop</button>
+
+<p id="status">Status: Idle</p>
+
+<div id="outside">
+    <div class="house left">Ravi's Home</div>
+    <div class="house right">Priya's Home</div>
+
+    <div id="home" onclick="addDust(event)">
+        <div id="r1" class="room"><div class="title">Living Room</div></div>
+        <div id="r2" class="room"><div class="title">Kitchen</div></div>
+        <div id="r3" class="room"><div class="title">Bedroom</div></div>
+        <div id="r4" class="room"><div class="title">Hall</div></div>
+        <div id="r5" class="room"><div class="title">Study Room</div></div>
+
+        <!-- DOORS -->
+        <div class="door" style="left:220px; top:80px;"></div>
+        <div class="door" style="left:440px; top:80px;"></div>
+        <div class="door" style="left:110px; top:165px;"></div>
+        <div class="door" style="left:330px; top:240px;"></div>
+        <div class="door" style="left:500px; top:165px;"></div>
+        <div class="door" style="left:330px; top:165px;"></div>
+        <div class="door" style="left:495px; top:165px;"></div>
+
+        <div id="robot"></div>
+    </div>
+
+    <div class="road"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

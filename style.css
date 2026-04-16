@@ -1,0 +1,112 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(to top, #2ecc71, #87ceeb);
+}
+
+h1 { color: white; }
+
+#outside {
+    width: 950px;
+    margin: auto;
+    padding: 30px;
+    background: linear-gradient(#55efc4, #00b894);
+    border-radius: 20px;
+    position: relative;
+}
+
+.house {
+    width: 120px;
+    height: 120px;
+    background: #d63031;
+    position: absolute;
+    top: 50px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.house.left { left: 20px; }
+.house.right { right: 20px; }
+
+.road {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background: #2d3436;
+}
+
+#home {
+    width: 660px;
+    height: 330px;
+    margin: auto;
+    position: relative;
+    border: 6px solid black;
+    background: white;
+}
+
+.room {
+    position: absolute;
+    border: 2px solid #555;
+}
+#r1 { left:0; top:0; width:220px; height:165px; }
+#r2 { left:220px; top:0; width:220px; height:165px; }
+#r3 { left:440px; top:0; width:220px; height:165px; }
+#r4 { left:0; top:165px; width:330px; height:165px; }
+#r5 { left:330px; top:165px; width:330px; height:165px; }
+
+.title {
+    font-size: 14px;
+    position: absolute;
+    top: 2px;
+    left: 5px;
+}
+
+.door {
+    position:absolute;
+    width: 40px;
+    height: 10px;
+    background: limegreen;
+}
+
+#robot {
+    width: 20px;
+    height: 20px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.dust {
+    width: 6px;
+    height: 6px;
+    background: brown;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.obstacle {
+    width: 20px;
+    height: 20px;
+    background: red;
+    position: absolute;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.start { background: #2ecc71; color: white; }
+.stop { background: #e74c3c; color: white; }
+
+#status {
+    color: white;
+    font-weight: bold;
+}
